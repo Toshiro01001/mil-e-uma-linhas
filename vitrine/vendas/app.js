@@ -214,7 +214,7 @@
     var box = limpar($('barras'));
     meses.forEach(function (m, i) {
       var nome = MESES[m.ini.getMonth()] + ' de ' + m.ini.getFullYear();
-      box.appendChild(el('button', { type: 'button', role: 'listitem', 'aria-pressed': String(i === mesEscolhido), 'aria-label': nome + ': ' + reais(m.total) + (m.atual ? ', até hoje' : ''),
+      box.appendChild(el('button', { type: 'button', 'aria-pressed': String(i === mesEscolhido), 'aria-label': nome + ': ' + reais(m.total) + (m.atual ? ', até hoje' : ''),
         aoClicar: function () { mesEscolhido = i; desenharAno(); } },
         el('span', { estilo: { height: Math.max(4, Math.round(m.total / max * 100)) + '%' } }), el('small', { texto: MES_CURTO[m.ini.getMonth()] })));
     });
