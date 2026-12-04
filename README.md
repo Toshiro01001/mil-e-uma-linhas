@@ -45,9 +45,11 @@ O visual anterior continua guardado. Para vê-lo, abra o site com `?kit=2` no en
 | Arquivo | Para que serve |
 |---|---|
 | `js/kit3.js` | Troca o exemplo da seção "Site na tela" e cuida da volta ao visual anterior com `?kit=2` (guarda só a palavra "2" na sessão do navegador) |
-| `css/kit3.css` | Todo o visual do Kit 3.0. Cada regra só vale na aparência Marca |
+| `css/kit3.css` | Todo o visual do Kit 3.0. Cada regra só vale na aparência Marca. O fim do arquivo cuida do montador do pedido e das demonstrações |
 | `img/kit3/` | As luzes (verde e prata azulada), o símbolo Fio e o "seu site." em metal, as duas molduras (celular e computador, desenho meu, sem marca) e as fotos reais de quatro sites de exemplo |
 | `fonts/fraunces-italica.woff2` e `fonts/anton.woff2` | Fraunces itálica para as frases e Anton para rótulos e números. Licença OFL, em `fonts/LICENCA-OFL.txt` |
+
+No montador do pedido (aba orçamento) e nas demonstrações, as caixas arredondadas deram lugar a linhas finas: a promessa do plano vai em Fraunces itálica, o prazo em Anton, os rótulos em letra de máquina com "//", e os tipos de pedido viraram abas com um risco prata embaixo. O verde fica só nos botões de ação. O destaque do plano marcado passou a se medir sozinho quando a aba aparece (antes, quem chegava pelo início via o "Essencial" apagado).
 
 O que muda no início: o título passa para a Fraunces itálica, com "seu site." em metal; o risco de luz verde faz o papel do fio desenhado; o símbolo Fio entra no lugar do 10/01!; e o mural dá lugar à seção "Site na tela", com a foto real de um site de exemplo no computador e no celular e botões para trocar o exemplo (dentista, advogada, contador e personal).
 

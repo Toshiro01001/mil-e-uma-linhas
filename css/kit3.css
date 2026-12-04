@@ -183,3 +183,65 @@ html[data-kit="3"][data-tema="marca"] #contato h3.sub { font-family: var(--serif
   html[data-kit="3"][data-tema="marca"] .k3-rolo img { width: 780px; max-width: none; }
   html[data-kit="3"][data-tema="marca"] .k3-arraste { display: block; margin: -8px 0 0; font-family: var(--mono); font-size: 12.5px; line-height: 20px; color: #7F8A96; }
 }
+
+/* ---------- montador do pedido (aba orçamento) ---------- */
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-dif summary, html[data-kit="3"][data-tema="marca"] #orcamento .orc-dif a, html[data-kit="3"][data-tema="marca"] #orcamento .orc-outros .link { color: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-dif[open] { border-bottom-color: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos { display: flex; flex-wrap: wrap; gap: 0 6px; margin: 0; border-bottom: 1px solid var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos .pilula { background: none; box-shadow: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; margin-bottom: -1px; padding: 10px 14px 11px; color: var(--cinza); font-weight: 500; }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos .pilula:hover { color: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos .pilula[aria-pressed="true"], html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos .pilula[aria-selected="true"] { color: var(--papel); border-bottom-color: var(--k3-prata); font-weight: 700; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora.pricing { --card: #0B0D12; --hair: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer { background: none; border: 0; border-radius: 0; overflow: visible; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__card { padding: 36px 0 32px; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__promise { font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: 31px; line-height: 1.14; letter-spacing: -.012em; min-height: 3.42em; max-width: 21em; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__amount { font-family: var(--reta); font-weight: 400; font-size: 88px; letter-spacing: .008em; color: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__label, html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__meta, html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__quote cite { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; letter-spacing: 0; text-transform: lowercase; color: var(--cinza); }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__label::before { content: "// "; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__toggle { background: none; border-color: #2A313B; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__thumb, html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__input:checked + .offer__check { background: var(--papel); border-color: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__col { padding: 26px 37px 28px 0; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__col + .offer__col { padding: 26px 0 28px 37px; }
+html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__bar { padding: 24px 0 8px; }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-info { background: none; border-color: #2A313B; color: var(--cinza); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-info:hover, html[data-kit="3"][data-tema="marca"] #orcamento .orc-info[aria-expanded="true"] { border-color: var(--k3-prata); color: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-ajuda { background: none; border-left: 1px solid var(--k3-prata); padding: 4px 0 4px 14px; }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-resumo { background: none; box-shadow: none; border: 0; border-top: 1px solid var(--k3-linha); border-radius: 0; padding: 26px 0 0; }
+html[data-kit="3"][data-tema="marca"] #orcamento .h-peq, html[data-kit="3"][data-tema="marca"] #demos .resumo h3 { font-family: var(--reta); font-weight: 400; font-size: 23px; line-height: 1.1; letter-spacing: .012em; text-transform: uppercase; }
+html[data-kit="3"][data-tema="marca"] #orcamento .orc-sep, html[data-kit="3"][data-tema="marca"] #orcamento .orc-carrinho li { border-color: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] #orcamento .botao.desligado { color: var(--cinza); border-color: #38424C; }
+html[data-kit="3"][data-tema="marca"] #orcamento h3.sub { font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -.015em; }
+html[data-kit="3"][data-tema="marca"] #orcamento .fin-ok, html[data-kit="3"][data-tema="marca"] #orcamento .email-menu { background: #0F1218; border: 1px solid var(--k3-linha); border-radius: 0; }
+html[data-kit="3"][data-tema="marca"] #orcamento .envio-area { border: 1px dashed #38424C; border-radius: 0; }
+
+/* ---------- demonstrações ---------- */
+html[data-kit="3"][data-tema="marca"] #demos .demo-abas { border-bottom-color: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] #demos .demo-abas button { border-bottom-width: 2px; margin-bottom: -1px; }
+html[data-kit="3"][data-tema="marca"] #demos .demo-abas button[aria-selected="true"] { color: var(--papel); border-bottom-color: var(--k3-prata); }
+html[data-kit="3"][data-tema="marca"] #demos .coluna { background: none; box-shadow: none; border: 0; border-top: 1px solid var(--k3-linha); border-radius: 0; padding: 14px 0 0; }
+html[data-kit="3"][data-tema="marca"] #demos .coluna h3 { font-family: var(--mono); font-size: 13px; font-weight: 400; text-transform: lowercase; color: var(--cinza); }
+html[data-kit="3"][data-tema="marca"] #demos .coluna h3::before { content: "// "; }
+html[data-kit="3"][data-tema="marca"] #demos .ped { background: #0F1218; border-color: var(--k3-linha); border-radius: 0; }
+html[data-kit="3"][data-tema="marca"] #demos .ped b { color: var(--k3-prata); }
+html[data-kit="3"][data-tema="marca"] #demos .chat { background: none; border-radius: 0; border-left: 1px solid var(--k3-linha); padding: 4px 0 4px 20px; }
+html[data-kit="3"][data-tema="marca"] #demos .fala { background: #12161D; }
+html[data-kit="3"][data-tema="marca"] #demos .fala.eu { background: var(--papel); }
+html[data-kit="3"][data-tema="marca"] #demos .resumo pre { color: var(--k3-prata); }
+html[data-kit="3"][data-tema="marca"] #demos .previa-moldura { background: none; border: 1px solid var(--k3-linha); border-radius: 0; }
+html[data-kit="3"][data-tema="marca"] #demos pre.db-saida, html[data-kit="3"][data-tema="marca"] #demos pre.codigo { background: #07090C; border: 1px solid var(--k3-linha); border-radius: 0; }
+html[data-kit="3"][data-tema="marca"] #demos .ascii-saida { border-radius: 0; }
+
+@media (max-width: 900px) {
+  html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__card { padding: 24px 0 26px; }
+  html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__promise { font-size: 25px; min-height: 4.6em; }
+  html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__amount { font-size: 64px; }
+  html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__col, html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__col + .offer__col { padding: 20px 0 22px; }
+  html[data-kit="3"][data-tema="marca"] #orcamento .ilha-ancora .offer__bar { padding: 20px 0 4px; }
+  html[data-kit="3"][data-tema="marca"] #demos .demo-abas button { border: 0; border-bottom: 1px solid var(--k3-linha); border-radius: 0; padding: 8px 2px; margin-bottom: 0; }
+  html[data-kit="3"][data-tema="marca"] #demos .demo-abas button[aria-selected="true"] { border-bottom-color: var(--k3-prata); }
+  html[data-kit="3"][data-tema="marca"] #demos .chat { border-left: 0; border-top: 1px solid var(--k3-linha); padding: 16px 0 0; }
+}
+@media (max-width: 760px) {
+  html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos { border-bottom: 0; gap: 0 4px; }
+  html[data-kit="3"][data-tema="marca"] #orcamento .orc-tipos .pilula { border-bottom-width: 1px; border-bottom-color: var(--k3-linha); margin-bottom: 0; padding: 10px 10px 11px; }
+}
