@@ -36,6 +36,25 @@ Para rodar no computador, sirva a pasta com qualquer servidor local, como `pytho
 
 Desenvolvido por Rodrigo Terroso Junior. O Claude, da Anthropic, foi usado como ferramenta durante o desenvolvimento.
 
+## Reforma do Kit Branding 3.0 (em teste)
+
+Estou trocando a identidade da aparência Marca pelo Kit Branding 3.0: metal líquido diante de uma luz de cinema. A reforma entra por partes, e a primeira é o início.
+
+Por enquanto ela só aparece para quem abre o site com `?kit=3` no endereço: [mileumalinhas.com.br/?kit=3](https://mileumalinhas.com.br/?kit=3). Vale até fechar a aba, e `?kit=2` volta para a versão atual. Quem entra pelo endereço normal não vê diferença.
+
+| Arquivo | Para que serve |
+|---|---|
+| `js/kit3.js` | Liga o modo de teste. Guarda só a palavra "3" na sessão do navegador. Também troca o exemplo da seção "Site na tela" |
+| `css/kit3.css` | Todo o visual novo. Cada regra só vale com o modo de teste ligado e na aparência Marca |
+| `img/kit3/` | As luzes (verde e prata azulada), o símbolo Fio e o "seu site." em metal, as duas molduras (celular e computador, desenho meu, sem marca) e as fotos reais de quatro sites de exemplo |
+| `fonts/fraunces-italica.woff2` e `fonts/anton.woff2` | Fraunces itálica para as frases e Anton para rótulos e números. Licença OFL, em `fonts/LICENCA-OFL.txt` |
+
+O que muda no início: o título passa para a Fraunces itálica, com "seu site." em metal; o risco de luz verde faz o papel do fio desenhado; o símbolo Fio entra no lugar do 10/01!; e o mural dá lugar à seção "Site na tela", com a foto real de um site de exemplo no computador e no celular e botões para trocar o exemplo (dentista, advogada, contador e personal).
+
+Nesta versão o metal é imagem pronta, então a abertura não usa WebGL. O movimento é só a luz, que acende uma vez e depois respira devagar, em CSS. Com "reduzir movimento" ligado, tudo fica parado.
+
+Vistoria de 04/12/2026: nenhum segredo nos arquivos novos, nenhum endereço de fora, nenhum estilo ou script dentro da página (a política de segurança não mudou), textos trocados só por `textContent`. Testei em 1366 px, iPhone 13 e 320 px, com menos movimento, pelo teclado e trocando de aparência com o modo de teste ligado. Sem o modo de teste, a página fica igual à de antes.
+
 ## Como o cliente faz um pedido
 
 ![Montador de orçamento no computador](img/orcamento-desktop.webp)

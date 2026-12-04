@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 880" width="440" height="880">
+  <defs>
+    <linearGradient id="aro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B7480"/><stop offset=".35" stop-color="#2A2F37"/><stop offset=".7" stop-color="#14171C"/><stop offset="1" stop-color="#4A525C"/></linearGradient>
+  </defs>
+  <!-- botoes laterais -->
+  <rect x="431" y="200" width="6" height="96" rx="3" fill="#2A2F37"/><rect x="3" y="170" width="6" height="52" rx="3" fill="#2A2F37"/><rect x="3" y="240" width="6" height="52" rx="3" fill="#2A2F37"/>
+  <!-- aro e borda: a tela (x19 y14, 402 x 852, raio 50) fica vazada -->
+  <path fill-rule="evenodd" fill="url(#aro)" d="M67 0h306a62 62 0 0 1 62 62v756a62 62 0 0 1-62 62H67a62 62 0 0 1-62-62V62A62 62 0 0 1 67 0zM69 14a50 50 0 0 0-50 50v752a50 50 0 0 0 50 50h302a50 50 0 0 0 50-50V64a50 50 0 0 0-50-50z"/>
+  <path fill-rule="evenodd" fill="#07090C" d="M69 5h302a57 57 0 0 1 57 57v756a57 57 0 0 1-57 57H69a57 57 0 0 1-57-57V62A57 57 0 0 1 69 5zM69 14a50 50 0 0 0-50 50v752a50 50 0 0 0 50 50h302a50 50 0 0 0 50-50V64a50 50 0 0 0-50-50z"/>
+  <!-- camera -->
+  <circle cx="220" cy="38" r="9" fill="#07090C"/><circle cx="220" cy="38" r="3.5" fill="#1B2330"/>
+</svg>

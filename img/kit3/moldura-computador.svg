@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A838F"/><stop offset=".18" stop-color="#3A4049"/><stop offset="1" stop-color="#16191E"/></linearGradient>
+    <linearGradient id="tampa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A626D"/><stop offset=".4" stop-color="#23272E"/><stop offset="1" stop-color="#3A4049"/></linearGradient>
+  </defs>
+  <!-- tampa: a tela (x172 y44, 1256 x 785) fica vazada -->
+  <path fill-rule="evenodd" fill="url(#tampa)" d="M176 18h1248a28 28 0 0 1 28 28v816H148V46a28 28 0 0 1 28-28zM172 44v785h1256V44z"/>
+  <path fill-rule="evenodd" fill="#07090C" d="M178 23h1244a25 25 0 0 1 25 25v809H153V48a25 25 0 0 1 25-25zM172 44v785h1256V44z"/>
+  <circle cx="800" cy="33" r="4" fill="#1B2330"/>
+  <!-- base -->
+  <path fill="url(#base)" d="M30 862h1540v18a40 40 0 0 1-40 40H70a40 40 0 0 1-40-40z"/>
+  <path fill="#0B0D12" d="M690 862h220v6a12 12 0 0 1-12 12H702a12 12 0 0 1-12-12z"/>
+</svg>
