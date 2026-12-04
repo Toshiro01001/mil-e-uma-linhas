@@ -19,6 +19,9 @@
     personal: { rotulo: 'personal', frase: 'O aluno reserva o treino pelo site.', link: 'https://toshiro01001.github.io/personal/', nome: 'Metalheart Performance' }
   };
   function arq(n, t) { return 'img/kit3/tela-' + n + '-' + t + '.webp'; }
+  function conj(n, t) { var b = 'img/kit3/tela-' + n + '-' + t; return t === 'd' ? b + '-720.webp 720w, ' + b + '.webp 1440w' : b + '-270.webp 270w, ' + b + '.webp 540w'; }
+  var leve = window.matchMedia && matchMedia('(max-width: 760px)').matches && (window.devicePixelRatio || 1) < 2.5;
+  function melhor(n, t) { return leve ? 'img/kit3/tela-' + n + '-' + t + (t === 'd' ? '-720' : '-270') + '.webp' : arq(n, t); }
   function carregar(src) { return new Promise(function (ok) { var i = new Image(); i.onload = i.onerror = function () { ok(); }; i.src = src; }); }
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -26,7 +29,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.hero .mc-cromo, .hero .mc-3d, .hero .mc-anel'), function (el) { el.remove(); });
     var prova = new Image();
     prova.onload = function () { raiz.classList.add('k3-img'); };
-    prova.src = 'img/kit3/seu-site.webp';
+    prova.src = (window.matchMedia && matchMedia('(max-width: 760px)').matches) ? 'img/kit3/seu-site-600.webp' : 'img/kit3/seu-site.webp';
 
     var palco = document.getElementById('k3-palco'), botoes = document.querySelectorAll('.k3-nichos button');
     if (!palco || !botoes.length) return;
@@ -36,9 +39,9 @@
       var minha = ++vez;
       Array.prototype.forEach.call(botoes, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-n') === n ? 'true' : 'false'); });
       palco.classList.add('k3-troca');
-      Promise.all([carregar(arq(n, 'd')), carregar(arq(n, 'm')), new Promise(function (r) { setTimeout(r, 160); })]).then(function () {
+      Promise.all([carregar(melhor(n, 'd')), carregar(melhor(n, 'm')), new Promise(function (r) { setTimeout(r, 160); })]).then(function () {
         if (minha !== vez) return;
-        d.src = arq(n, 'd'); m.src = arq(n, 'm');
+        d.srcset = conj(n, 'd'); m.srcset = conj(n, 'm'); d.src = arq(n, 'd'); m.src = arq(n, 'm');
         d.alt = 'Site de exemplo ' + x.nome + ' aberto no computador'; m.alt = 'O mesmo site aberto no celular';
         rot.textContent = x.rotulo; fr.textContent = x.frase; palco.href = x.link;
         palco.classList.remove('k3-troca');
@@ -46,7 +49,7 @@
     }
     Array.prototype.forEach.call(botoes, function (b) {
       b.addEventListener('click', function () { trocar(b.getAttribute('data-n')); });
-      b.addEventListener('pointerenter', function () { var n = b.getAttribute('data-n'); carregar(arq(n, 'd')); carregar(arq(n, 'm')); }, { once: true });
+      b.addEventListener('pointerenter', function () { var n = b.getAttribute('data-n'); carregar(melhor(n, 'd')); carregar(melhor(n, 'm')); }, { once: true });
     });
   });
 })();

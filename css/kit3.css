@@ -36,6 +36,7 @@ html[data-kit="3"][data-tema="marca"] .hero-palco { display: none; }
   html[data-kit="3"][data-tema="marca"] .k3-rot span { display: inline; margin-left: .6em; }
   html[data-kit="3"][data-tema="marca"] .k3-fio { bottom: 0; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .45)); }
 }
+@media (max-width: 760px) { html.k3-img[data-kit="3"][data-tema="marca"] .slogan .fino { background-image: url("../img/kit3/seu-site-600.webp"); } }
 @media (max-width: 520px) {
   html[data-kit="3"][data-tema="marca"] .hero-linha .acoes { flex-direction: column; align-items: stretch; }
   html[data-kit="3"][data-tema="marca"] .hero .botao:not(.cheio) { align-self: center; }
