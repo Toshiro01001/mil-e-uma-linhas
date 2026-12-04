@@ -21,7 +21,7 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências. Cookies e requ
 | `js/orcamento.js` | Montador do pedido e carrinho (fica salvo no aparelho do cliente). **O site não mostra preços:** a lista `PEDIDOS` tem os serviços, planos, adicionais e prazos, e `LINGUAGENS` alimenta a aba que explica cada linguagem. A tabela de preços fica só no servidor de cobranças, que é privado. Mudou a lista `PEDIDOS`? Gere de novo o catálogo do servidor (veja o README dele) |
 | `js/pedido.js` | Tela de finalização: confere o carrinho, pede nome, e-mail e WhatsApp, e uma descrição de 500 a 3.000 caracteres do que o cliente quer. Envia ao meu servidor; se ele estiver fora, oferece o e-mail com tudo escrito |
 | `js/guia.js` | Aba que explica o que cada linguagem faz. É só informação: quem escolhe a linguagem de cada projeto sou eu |
-| `js/marca-premium/` | Componentes premium da aparência Marca, na abertura: "seu site." em metal líquido (Cromo), anel de metal no botão principal (Mercúrio) e o símbolo 10/01! em 3D. São arquivos compilados: a fonte fica no repositório privado, em `vitrines-fonte/m1l-marca-premium/`. Entram um por vez depois que a página carrega; em aparelho lento, no celular (o 3D), sem WebGL ou com "menos movimento" fica a versão parada. Licenças em `js/licencas/` |
+| `js/marca-premium/` | **Fora de uso desde 04/12/2026** (o Kit 3.0 usa metal em imagem). Eram os componentes premium da aparência Marca, na abertura: "seu site." em metal líquido (Cromo), anel de metal no botão principal (Mercúrio) e o símbolo 10/01! em 3D. São arquivos compilados: a fonte fica no repositório privado, em `vitrines-fonte/m1l-marca-premium/`. Entram um por vez depois que a página carrega; em aparelho lento, no celular (o 3D), sem WebGL ou com "menos movimento" fica a versão parada. Licenças em `js/licencas/` |
 | `js/medicao.js` | Aviso de consentimento e medição de visitas. Os IDs do Google Analytics e do Pixel da Meta ficam no topo do arquivo; sem eles, o arquivo não faz nada. Os dois só são carregados depois do toque em **Aceitar**, e o botão **Medição**, no rodapé, deixa a pessoa mudar a escolha |
 | `js/demos.js` | As demonstrações. Tudo roda no navegador de quem usa |
 | `js/linguagens.js` | A mesma regra em 16 linguagens; cada programa foi compilado ou executado de verdade |
@@ -36,28 +36,28 @@ Para rodar no computador, sirva a pasta com qualquer servidor local, como `pytho
 
 Desenvolvido por Rodrigo Terroso Junior. O Claude, da Anthropic, foi usado como ferramenta durante o desenvolvimento.
 
-## Reforma do Kit Branding 3.0 (em teste)
+## Kit Branding 3.0 na aparência Marca
 
-Estou trocando a identidade da aparência Marca pelo Kit Branding 3.0: metal líquido diante de uma luz de cinema. A reforma entra por partes, e a primeira é o início.
+Desde 04/12/2026 a aparência Marca, que é a padrão, usa o Kit Branding 3.0: metal líquido diante de uma luz de cinema. As outras cinco aparências (ASCII, Empresa, Loja, Painel e Agenda) não mudaram.
 
-Por enquanto ela só aparece para quem abre o site com `?kit=3` no endereço: [mileumalinhas.com.br/?kit=3](https://mileumalinhas.com.br/?kit=3). Vale até fechar a aba, e `?kit=2` volta para a versão atual. Quem entra pelo endereço normal não vê diferença.
+O visual anterior continua guardado. Para vê-lo, abra o site com `?kit=2` no endereço; vale até fechar a aba, e `?kit=3` religa o novo.
 
 | Arquivo | Para que serve |
 |---|---|
-| `js/kit3.js` | Liga o modo de teste. Guarda só a palavra "3" na sessão do navegador. Também troca o exemplo da seção "Site na tela" |
-| `css/kit3.css` | Todo o visual novo. Cada regra só vale com o modo de teste ligado e na aparência Marca |
+| `js/kit3.js` | Troca o exemplo da seção "Site na tela" e cuida da volta ao visual anterior com `?kit=2` (guarda só a palavra "2" na sessão do navegador) |
+| `css/kit3.css` | Todo o visual do Kit 3.0. Cada regra só vale na aparência Marca |
 | `img/kit3/` | As luzes (verde e prata azulada), o símbolo Fio e o "seu site." em metal, as duas molduras (celular e computador, desenho meu, sem marca) e as fotos reais de quatro sites de exemplo |
 | `fonts/fraunces-italica.woff2` e `fonts/anton.woff2` | Fraunces itálica para as frases e Anton para rótulos e números. Licença OFL, em `fonts/LICENCA-OFL.txt` |
 
 O que muda no início: o título passa para a Fraunces itálica, com "seu site." em metal; o risco de luz verde faz o papel do fio desenhado; o símbolo Fio entra no lugar do 10/01!; e o mural dá lugar à seção "Site na tela", com a foto real de um site de exemplo no computador e no celular e botões para trocar o exemplo (dentista, advogada, contador e personal).
 
-Nas outras abas (serviços, projetos, demos, linguagens, orçamento, contato e M1L!), o modo de teste troca os títulos para a Fraunces itálica, põe um risco de luz prata azulada no lugar do traço verde do cabeçalho, deixa os botões arredondados, passa nomes e números para a Anton e tira as caixas das listas (linguagens, canais de contato, jeito de trabalhar), que ficam separadas por um fio. O montador do pedido e as demonstrações não mudaram.
+Nas outras abas (serviços, projetos, demos, linguagens, orçamento, contato e M1L!), o Kit 3.0 troca os títulos para a Fraunces itálica, põe um risco de luz prata azulada no lugar do traço verde do cabeçalho, deixa os botões arredondados, passa nomes e números para a Anton e tira as caixas das listas (linguagens, canais de contato, jeito de trabalhar), que ficam separadas por um fio. O montador do pedido e as demonstrações não mudaram.
 
-Na aba M1L!, a seção "A identidade" passa a mostrar o Kit 3.0: o símbolo Fio, os três lugares do metal, as três luzes, as três fontes e os posts com site na tela. No celular, cada prancha rola para o lado para continuar legível. O manifesto ganhou o Fio e a luz verde. As duas cenas geradas por computador do Kit anterior não aparecem no modo de teste.
+Na aba M1L!, a seção "A identidade" passa a mostrar o Kit 3.0: o símbolo Fio, os três lugares do metal, as três luzes, as três fontes e os posts com site na tela. No celular, cada prancha rola para o lado para continuar legível. O manifesto ganhou o Fio e a luz verde. As duas cenas geradas por computador do Kit anterior saíram.
 
-Nesta versão o metal é imagem pronta, então a abertura não usa WebGL. O movimento é só a luz, que acende uma vez e depois respira devagar, em CSS. Com "reduzir movimento" ligado, tudo fica parado.
+O metal é imagem pronta, então a abertura não usa mais WebGL e a página deixou de carregar os componentes premium antigos (`js/marca-premium/`, cerca de 590 KB), que continuam na pasta só como registro. O movimento é só a luz, que acende uma vez e depois respira devagar, em CSS. Com "reduzir movimento" ligado, tudo fica parado.
 
-Vistoria de 04/12/2026 (início e, depois, as outras abas): nenhum segredo nos arquivos novos, nenhum endereço de fora, nenhum estilo ou script dentro da página (a política de segurança não mudou), textos trocados só por `textContent`. Testei em 1366 px, iPhone 13 e 320 px, com menos movimento, pelo teclado e trocando de aparência com o modo de teste ligado. Sem o modo de teste, a página fica igual à de antes.
+Vistoria de 04/12/2026 (início e, depois, as outras abas): nenhum segredo nos arquivos novos, nenhum endereço de fora, nenhum estilo ou script dentro da página (a política de segurança não mudou), textos trocados só por `textContent`. Testei em 1366 px, iPhone 13 e 320 px, com menos movimento, pelo teclado e trocando de aparência. Ao ligar para todos, conferi também o visual anterior com `?kit=2`, as outras aparências, o favicon novo (o Fio) e a imagem de compartilhamento nova.
 
 ## Como o cliente faz um pedido
 

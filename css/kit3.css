@@ -1,6 +1,6 @@
-/* Mil e Uma Linhas!: reforma do Kit Branding 3.0 na aparência Marca (em teste).
-   Só vale com data-kit="3" na página, que o js/kit3.js põe quando o endereço tem ?kit=3.
-   Sem isso, a única regra ativa é a que esconde as peças novas. */
+/* Mil e Uma Linhas!: Kit Branding 3.0 na aparência Marca.
+   Cada regra vale com data-kit="3" (que já vem na página) e data-tema="marca".
+   Com ?kit=2 no endereço, o js/kit3.js tira o data-kit e a página volta ao visual anterior. */
 @font-face { font-family: "Fraunces M1L"; src: url("../fonts/fraunces-italica.woff2") format("woff2"); font-style: italic; font-weight: 400 600; font-display: swap; }
 @font-face { font-family: "Anton"; src: url("../fonts/anton.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 .k3 { display: none; }
@@ -9,6 +9,7 @@ html[data-kit="3"][data-tema="marca"] { --k3-prata: #D5DAE2; --k3-linha: #1B2029
 html[data-kit="3"][data-tema="marca"] body { background-color: #0B0D12; background-image: url("../img/marca/grao.png"); background-repeat: repeat; background-size: 96px 96px; }
 html[data-kit="3"][data-tema="marca"] .k2 { display: none; }
 html[data-kit="3"][data-tema="marca"] .marca-logo { height: 28px; }
+html:not([data-kit="3"])[data-tema="marca"] .marca-logo { height: 26px; }
 
 /* ---------- abertura: o risco de luz é o chão do título ---------- */
 html[data-kit="3"][data-tema="marca"] .hero { padding-top: clamp(28px, 5vh, 56px); }

@@ -1,15 +1,16 @@
-/* Mil e Uma Linhas!: reforma do Kit Branding 3.0 na aparência Marca, ainda em teste.
-   Só liga com ?kit=3 no endereço (fica valendo até fechar a aba; ?kit=2 desliga). Sem isso, este arquivo não faz nada.
-   Guarda só a palavra "3" na sessão do navegador. Nenhum dado pessoal. */
+/* Mil e Uma Linhas!: Kit Branding 3.0 na aparência Marca.
+   A página já nasce com data-kit="3". Este arquivo cuida de duas coisas:
+   1. a volta para o visual anterior, com ?kit=2 no endereço (vale até fechar a aba; ?kit=3 religa);
+   2. a troca do exemplo na seção "Site na tela".
+   Guarda só a palavra "2" na sessão do navegador. Nenhum dado pessoal. */
 (function () {
-  var raiz = document.documentElement, liga = false, busca = location.search;
+  var raiz = document.documentElement, antigo = false, busca = location.search;
   try {
-    if (/[?&]kit=3\b/.test(busca)) sessionStorage.setItem('m1l-kit', '3');
-    if (/[?&]kit=2\b/.test(busca)) sessionStorage.removeItem('m1l-kit');
-    liga = sessionStorage.getItem('m1l-kit') === '3';
-  } catch (e) { liga = /[?&]kit=3\b/.test(busca); }
-  if (!liga) return;
-  raiz.setAttribute('data-kit', '3');
+    if (/[?&]kit=2\b/.test(busca)) sessionStorage.setItem('m1l-kit', '2');
+    if (/[?&]kit=3\b/.test(busca)) sessionStorage.removeItem('m1l-kit');
+    antigo = sessionStorage.getItem('m1l-kit') === '2';
+  } catch (e) { antigo = /[?&]kit=2\b/.test(busca); }
+  if (antigo) { raiz.removeAttribute('data-kit'); return; }
 
   var NICHOS = {
     dentista: { rotulo: 'dentista', frase: 'O paciente vê o horário antes de ligar.', link: 'https://toshiro01001.github.io/dentista/', nome: 'Nascente Odontologia' },
@@ -23,8 +24,6 @@
   document.addEventListener('DOMContentLoaded', function () {
     /* o metal desta versão é imagem pronta: os efeitos em WebGL da abertura antiga não entram */
     Array.prototype.forEach.call(document.querySelectorAll('.hero .mc-cromo, .hero .mc-3d, .hero .mc-anel'), function (el) { el.remove(); });
-    var logo = document.querySelector('.marca-logo');
-    if (logo) { logo.src = 'img/marca/cromo-m1l.webp'; logo.width = 74; logo.height = 32; }
     var prova = new Image();
     prova.onload = function () { raiz.classList.add('k3-img'); };
     prova.src = 'img/kit3/seu-site.webp';
