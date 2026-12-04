@@ -51,9 +51,13 @@ Por enquanto ela só aparece para quem abre o site com `?kit=3` no endereço: [m
 
 O que muda no início: o título passa para a Fraunces itálica, com "seu site." em metal; o risco de luz verde faz o papel do fio desenhado; o símbolo Fio entra no lugar do 10/01!; e o mural dá lugar à seção "Site na tela", com a foto real de um site de exemplo no computador e no celular e botões para trocar o exemplo (dentista, advogada, contador e personal).
 
+Nas outras abas (serviços, projetos, demos, linguagens, orçamento, contato e M1L!), o modo de teste troca os títulos para a Fraunces itálica, põe um risco de luz prata azulada no lugar do traço verde do cabeçalho, deixa os botões arredondados, passa nomes e números para a Anton e tira as caixas das listas (linguagens, canais de contato, jeito de trabalhar), que ficam separadas por um fio. O montador do pedido e as demonstrações não mudaram.
+
+Na aba M1L!, a seção "A identidade" passa a mostrar o Kit 3.0: o símbolo Fio, os três lugares do metal, as três luzes, as três fontes e os posts com site na tela. No celular, cada prancha rola para o lado para continuar legível. O manifesto ganhou o Fio e a luz verde. As duas cenas geradas por computador do Kit anterior não aparecem no modo de teste.
+
 Nesta versão o metal é imagem pronta, então a abertura não usa WebGL. O movimento é só a luz, que acende uma vez e depois respira devagar, em CSS. Com "reduzir movimento" ligado, tudo fica parado.
 
-Vistoria de 04/12/2026: nenhum segredo nos arquivos novos, nenhum endereço de fora, nenhum estilo ou script dentro da página (a política de segurança não mudou), textos trocados só por `textContent`. Testei em 1366 px, iPhone 13 e 320 px, com menos movimento, pelo teclado e trocando de aparência com o modo de teste ligado. Sem o modo de teste, a página fica igual à de antes.
+Vistoria de 04/12/2026 (início e, depois, as outras abas): nenhum segredo nos arquivos novos, nenhum endereço de fora, nenhum estilo ou script dentro da página (a política de segurança não mudou), textos trocados só por `textContent`. Testei em 1366 px, iPhone 13 e 320 px, com menos movimento, pelo teclado e trocando de aparência com o modo de teste ligado. Sem o modo de teste, a página fica igual à de antes.
 
 ## Como o cliente faz um pedido
 

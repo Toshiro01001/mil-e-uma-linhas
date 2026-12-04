@@ -98,3 +98,86 @@ html[data-kit="3"][data-tema="marca"] .ap-mostra b { font-family: var(--reta); f
   html[data-kit="3"][data-tema="marca"] .k3-fone { right: -6%; width: 25%; }
   html[data-kit="3"][data-tema="marca"] .k3-abrir { text-align: left; }
 }
+
+/* =================== as outras abas =================== */
+/* cabeçalho de cada aba: frase em serifa e um risco de luz prata no lugar do traço verde */
+html[data-kit="3"][data-tema="marca"] .aba-cab h2 { font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: clamp(44px, 6.6vw, 92px); line-height: 1.04; letter-spacing: -.02em; font-variation-settings: normal; margin-bottom: 30px; }
+html[data-kit="3"][data-tema="marca"] .aba-cab h2 .fino, html[data-kit="3"][data-tema="marca"] #m1l .aba-cab h2 .fino { font-weight: 400; letter-spacing: -.02em; color: #AEB7C0; }
+html[data-kit="3"][data-tema="marca"] .aba-cab h2 .pv { padding-bottom: .12em; margin-bottom: -.12em; padding-right: .08em; margin-right: -.08em; }
+html[data-kit="3"][data-tema="marca"] .aba-linha::before { height: 1px; background: linear-gradient(90deg, rgba(185, 194, 238, .1), rgba(185, 194, 238, .6) 14%, #F4F6FF 24%, rgba(185, 194, 238, .6) 34%, rgba(185, 194, 238, .14) 62%, rgba(185, 194, 238, 0)); }
+html[data-kit="3"][data-tema="marca"] .aba-linha::after { left: 0; bottom: -28px; width: min(72%, 620px); height: 56px; border-radius: 0; box-shadow: none; pointer-events: none; background: radial-gradient(ellipse 50% 50% at 34% 50%, rgba(85, 96, 176, .42), rgba(85, 96, 176, 0) 100%); }
+html[data-kit="3"][data-tema="marca"] .botao { border-radius: 999px; }
+html[data-kit="3"][data-tema="marca"] .aba-linha .acoes { align-items: center; gap: 10px 22px; }
+html[data-kit="3"][data-tema="marca"] .aba-linha .acoes .botao:not(.cheio) { background: none; box-shadow: none; border: 0; border-bottom: 1px solid #7F8A96; border-radius: 0; padding: 6px 2px 5px; }
+html[data-kit="3"][data-tema="marca"] .aba-linha .acoes .botao:not(.cheio):hover { border-bottom-color: var(--papel); }
+
+/* títulos de bloco em serifa, nomes e números em letra reta */
+html[data-kit="3"][data-tema="marca"] .mm-bloco h3, html[data-kit="3"][data-tema="marca"] .paineis h3, html[data-kit="3"][data-tema="marca"] .mm-manifesto h3 { font-family: var(--serifa); font-style: italic; font-weight: 400; letter-spacing: -.015em; }
+html[data-kit="3"][data-tema="marca"] .mm-bloco h3 { font-size: clamp(34px, 4.6vw, 60px); line-height: 1.05; margin-bottom: 24px; }
+html[data-kit="3"][data-tema="marca"] .paineis h3 { font-size: clamp(34px, 4vw, 52px); line-height: 1.05; }
+html[data-kit="3"][data-tema="marca"] .proj h4, html[data-kit="3"][data-tema="marca"] .vit-card h4, html[data-kit="3"][data-tema="marca"] .vit-card h3, html[data-kit="3"][data-tema="marca"] .lang h3, html[data-kit="3"][data-tema="marca"] .mm-jeito b, html[data-kit="3"][data-tema="marca"] .mm-passos b, html[data-kit="3"][data-tema="marca"] .canal h3 { font-family: var(--reta); font-weight: 400; letter-spacing: .012em; text-transform: uppercase; }
+html[data-kit="3"][data-tema="marca"] .proj h4, html[data-kit="3"][data-tema="marca"] .lang h3 { font-size: 23px; line-height: 1.1; }
+html[data-kit="3"][data-tema="marca"] .mm-jeito b { font-size: 22px; line-height: 1.1; }
+html[data-kit="3"][data-tema="marca"] .mm-passos b { font-size: 19px; }
+
+/* menos caixas: listas separadas por um fio */
+html[data-kit="3"][data-tema="marca"] .lang, html[data-kit="3"][data-tema="marca"] .canal, html[data-kit="3"][data-tema="marca"] .mm-jeito li { background: none; border: 0; border-top: 1px solid var(--k3-linha); border-radius: 0; box-shadow: none; }
+html[data-kit="3"][data-tema="marca"] .lang { padding: 22px 0 26px; }
+html[data-kit="3"][data-tema="marca"] .lang:hover { border-color: #38424C; }
+html[data-kit="3"][data-tema="marca"] .canal { padding: 24px 0; }
+html[data-kit="3"][data-tema="marca"] .canal-wip { border-top-style: dashed; border-top-color: rgba(255, 138, 107, .45); }
+html[data-kit="3"][data-tema="marca"] .mm-jeito li { padding: 20px 0 24px; }
+html[data-kit="3"][data-tema="marca"] .mm-jeito { gap: 0 32px; }
+html[data-kit="3"][data-tema="marca"] .arvore-grade { border-color: var(--k3-linha); border-radius: 10px; }
+html[data-kit="3"][data-tema="marca"] .proj-img { border-radius: 10px; border-color: var(--k3-linha); }
+
+/* ---------- aba M1L! ---------- */
+html[data-kit="3"][data-tema="marca"] #m1l .mm-fio, html[data-kit="3"][data-tema="marca"] .mm-fio-area .mm-bloco::before { display: none; }
+html[data-kit="3"][data-tema="marca"] .mm-fio-area { padding-left: clamp(16px, 4vw, 48px); }
+html[data-kit="3"][data-tema="marca"] .mm-creio li { font-family: var(--serifa); font-style: italic; font-weight: 400; letter-spacing: -.015em; line-height: 1.12; border-top-color: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] .mm-oque div, html[data-kit="3"][data-tema="marca"] .mm-passos li, html[data-kit="3"][data-tema="marca"] .mm-ficha li { border-color: var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] .mm-passos li::before { font-family: var(--reta); font-size: 22px; color: var(--k3-prata); }
+html[data-kit="3"][data-tema="marca"] .mm-manifesto { background: #0B0D12; border-color: var(--k3-linha); position: relative; isolation: isolate; overflow: hidden; }
+html[data-kit="3"][data-tema="marca"] .mm-manifesto::before { content: ""; position: absolute; left: 24%; top: 100%; width: clamp(900px, 200vw, 1700px); aspect-ratio: 1950 / 900; transform: translate(-50%, -50%); background: url("../img/kit3/luz-verde.webp") center / 100% 100% no-repeat; pointer-events: none; z-index: -1; max-width: none; }
+html[data-kit="3"][data-tema="marca"] .mm-manifesto .mm-simbolo { display: none; }
+html[data-kit="3"][data-tema="marca"] .k3-simbolo { display: block; width: min(100%, 400px); height: auto; justify-self: center; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .45)); }
+html[data-kit="3"][data-tema="marca"] .mm-manifesto h3 { font-size: clamp(38px, 5vw, 64px); line-height: 1.05; }
+html[data-kit="3"][data-tema="marca"] .mm-man-texto { text-shadow: 0 2px 18px rgba(11, 13, 18, .9); }
+html[data-kit="3"][data-tema="marca"] .mm-man-texto .mm-slogan { font-family: var(--serifa); font-style: italic; font-weight: 400; letter-spacing: -.015em; padding-bottom: 0; }
+html[data-kit="3"][data-tema="marca"] .mm-slogan::after { display: none; }
+html[data-kit="3"][data-tema="marca"] .mm-ident { display: none; }
+html[data-kit="3"][data-tema="marca"] .k3-ident { display: block; max-width: 1120px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 48px) 0; box-sizing: content-box; }
+html[data-kit="3"][data-tema="marca"] .k3-rot2 { margin: 0 0 14px; font-family: var(--mono); font-size: 13.5px; line-height: 20px; color: #7F8A96; }
+html[data-kit="3"][data-tema="marca"] .k3-ident h3 { margin: 0 0 18px; font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: clamp(38px, 5.4vw, 72px); line-height: 1.04; letter-spacing: -.02em; }
+html[data-kit="3"][data-tema="marca"] .k3-ident .intro { font-size: 19px; line-height: 1.45; color: #AEB7C0; max-width: 46ch; margin: 0 0 clamp(32px, 5vw, 56px); }
+html[data-kit="3"][data-tema="marca"] .k3-resumo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; border-top: 1px solid var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] .k3-resumo li { display: flex; flex-direction: column; gap: 6px; padding: 22px 0 26px; }
+html[data-kit="3"][data-tema="marca"] .k3-resumo b { font-family: var(--reta); font-weight: 400; font-size: clamp(56px, 7vw, 96px); line-height: .95; color: var(--k3-prata); }
+html[data-kit="3"][data-tema="marca"] .k3-resumo span { font-size: 16px; line-height: 1.4; color: #AEB7C0; max-width: 18ch; }
+html[data-kit="3"][data-tema="marca"] .k3-peca { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; padding: clamp(32px, 5vw, 56px) 0 0; margin-top: clamp(32px, 5vw, 56px); border-top: 1px solid var(--k3-linha); }
+html[data-kit="3"][data-tema="marca"] .k3-peca-txt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 10px 48px; align-items: baseline; }
+html[data-kit="3"][data-tema="marca"] .k3-peca h4 { margin: 0; font-family: var(--reta); font-weight: 400; font-size: clamp(28px, 3.4vw, 40px); line-height: 1; letter-spacing: .01em; text-transform: uppercase; }
+html[data-kit="3"][data-tema="marca"] .k3-peca p { margin: 0; font-size: 17.5px; line-height: 1.5; color: #AEB7C0; max-width: 56ch; }
+html[data-kit="3"][data-tema="marca"] .k3-peca img { display: block; width: 100%; height: auto; border-radius: 12px; }
+html[data-kit="3"][data-tema="marca"] .k3-rolo { display: block; border-radius: 12px; }
+html[data-kit="3"][data-tema="marca"] .k3-rolo:focus-visible { outline: 2px solid var(--papel); outline-offset: 4px; }
+html[data-kit="3"][data-tema="marca"] .k3-fecho { display: block; margin: clamp(32px, 5vw, 56px) 0 0; padding-top: 22px; border-top: 1px solid var(--k3-linha); font-size: 17.5px; line-height: 1.5; color: #AEB7C0; max-width: 60ch; }
+html[data-kit="3"][data-tema="marca"] .mm-fim h3 { font-family: var(--serifa); font-style: italic; font-weight: 400; letter-spacing: -.02em; line-height: 1.02; font-variation-settings: normal; }
+@media (max-width: 760px) {
+  html[data-kit="3"][data-tema="marca"] .k3-resumo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  html[data-kit="3"][data-tema="marca"] .k3-peca-txt { grid-template-columns: minmax(0, 1fr); }
+  html[data-kit="3"][data-tema="marca"] .mm-jeito li, html[data-kit="3"][data-tema="marca"] .mm-jeito li:nth-child(n+4) { grid-column: 1 / -1; }
+  html[data-kit="3"][data-tema="marca"] .k3-simbolo { width: 200px; justify-self: start; }
+  html[data-kit="3"][data-tema="marca"] .mm-manifesto::before { left: 50%; }
+}
+
+/* a aba M1L! tem regras próprias com #m1l: aqui elas recebem o mesmo tratamento */
+html[data-kit="3"][data-tema="marca"] #m1l.folha { --fundo: #0B0D12; background: none; }
+html[data-kit="3"][data-tema="marca"] #m1l .botao { border-radius: 999px; }
+html[data-kit="3"][data-tema="marca"] #m1l .aba-linha .acoes .botao:not(.cheio) { background: none; box-shadow: none; border: 0; border-bottom: 1px solid #7F8A96; border-radius: 0; padding: 6px 2px 5px; }
+html[data-kit="3"][data-tema="marca"] #contato h3.sub { font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -.015em; }
+@media (max-width: 760px) {
+  html[data-kit="3"][data-tema="marca"] .k3-rolo { overflow-x: auto; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  html[data-kit="3"][data-tema="marca"] .k3-rolo img { width: 780px; max-width: none; }
+  html[data-kit="3"][data-tema="marca"] .k3-arraste { display: block; margin: -8px 0 0; font-family: var(--mono); font-size: 12.5px; line-height: 20px; color: #7F8A96; }
+}
