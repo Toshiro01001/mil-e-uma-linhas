@@ -25,13 +25,23 @@ window.MUL_DEMOS = (function () {
         var doGrupo = lista.filter(function (p) { return p.etapa === et[0]; });
         if (!doGrupo.length) c.appendChild(el('p', 'vazio', idx === 0 ? 'Nenhum pedido novo. Registre um acima.' : 'Nada por aqui ainda.'));
         doGrupo.forEach(function (p) {
-          var d = el('div', 'ped');
+          var d = el('div', 'ped'); d.setAttribute('data-ped', p.id);
           d.appendChild(el('b', null, '#' + p.id));
           d.appendChild(document.createTextNode(p.qtd + ' x ' + ITENS[p.item][0] + ' para ' + p.nome));
           if (et[2]) {
             var br = document.createElement('br'); d.appendChild(br);
             var b = el('button', 'botao', et[2]); b.type = 'button';
-            b.addEventListener('click', function () { p.etapa = ETAPAS[idx + 1][0]; render(); });
+            b.addEventListener('click', function () {
+              var focado = document.activeElement === b;
+              p.etapa = ETAPAS[idx + 1][0]; render();
+              // O botão some ao redesenhar: o foco do teclado segue o pedido, ou fica no próximo da mesma coluna.
+              if (focado) {
+                var card = q.querySelector('[data-ped="' + p.id + '"]');
+                var alvo = card.querySelector('button') || q.children[idx].querySelector('button');
+                if (!alvo) { card.setAttribute('tabindex', '-1'); alvo = card; }
+                alvo.focus();
+              }
+            });
             d.appendChild(b);
           }
           c.appendChild(d);

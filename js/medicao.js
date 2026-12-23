@@ -69,9 +69,23 @@
     });
   }
 
-  function fechar() { if (aviso) { aviso.remove(); aviso = null; } }
+  // Quem usa teclado não perde o lugar: ao fechar, o foco volta ao botão que abriu o aviso
+  // ou, no primeiro acesso, vai para o conteúdo. Sem foco dentro do aviso (toque, mouse no Safari), nada muda.
+  var origem = null;
+  function fechar() {
+    if (!aviso) return;
+    var dentro = aviso.contains(document.activeElement);
+    aviso.remove(); aviso = null;
+    if (dentro) {
+      var alvo = origem && origem.isConnected && origem.getClientRects().length ? origem : document.getElementById('conteudo');
+      if (alvo) alvo.focus({ preventScroll: true });
+    }
+    origem = null;
+  }
 
-  function mostrar() {
+  function mostrar(e) {
+    var pedido = !!(e && e.currentTarget);
+    if (pedido) origem = e.currentTarget;
     if (aviso) { aviso.querySelector('button').focus(); return; }
     aviso = document.createElement('section');
     aviso.className = 'medicao';
@@ -96,6 +110,7 @@
     linha.appendChild(nao); linha.appendChild(sim);
     aviso.appendChild(p); aviso.appendChild(linha);
     document.body.appendChild(aviso);
+    if (pedido) nao.focus();
   }
 
   function pronto() {
