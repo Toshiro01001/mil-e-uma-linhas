@@ -7,12 +7,13 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--fundo); color: var(--papel); font-family: var(--texto); font-size: 17px; line-height: 1.5; }
 a { color: var(--verde); }
+a[href^="mailto:"] { display: inline-block; }   /* com o <wbr> do e-mail: só quebra depois do @ quando ele não cabe inteiro */
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
 .topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--traco); font-family: var(--mono); font-size: 14px; }
 .marca { color: var(--papel); text-decoration: none; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
 .marca b { color: var(--verde); }
 .topo-nota { color: var(--cinza); }
-main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 24px; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 24px; overflow-wrap: break-word; }   /* reserva: palavra que não cabe nem sozinha quebra em vez de passar da tela */
 h1 { font-size: clamp(30px, 6vw, 48px); line-height: 1.05; margin: 0 0 12px; letter-spacing: -1px; }
 .intro { color: var(--cinza); max-width: 62ch; margin: 0 0 28px; }
 .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
